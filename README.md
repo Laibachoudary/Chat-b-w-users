@@ -1,18 +1,5 @@
-# Salesforce DX Project: Next Steps
+# Salesforce DX Project: 
 
-Now that you’ve created a Salesforce DX project, what’s next? Here are some documentation resources to get you started.
+creating a real-time internal chat system in Salesforce using Lightning Web Components (LWC), a custom Message__c object to store chat data (Sender, Receiver, Text), and Apex methods for saving and retrieving messages. For real-time updates, we used Platform Events (Chat_Event__e) and subscribed to them using the EMP API (lightning/empApi) in LWC. Additionally, we used a custom pub-sub mechanism for component communication (like selecting users). Messages are shown instantly on both sender and receiver sides without refreshing, and they are also saved in Salesforce for record-keeping.
 
-## How Do You Plan to Deploy Your Changes?
-
-Do you want to deploy a set of changes, or create a self-contained application? Choose a [development model](https://developer.salesforce.com/tools/vscode/en/user-guide/development-models).
-
-## Configure Your Salesforce DX Project
-
-The `sfdx-project.json` file contains useful configuration information for your project. See [Salesforce DX Project Configuration](https://developer.salesforce.com/docs/atlas.en-us.sfdx_dev.meta/sfdx_dev/sfdx_dev_ws_config.htm) in the _Salesforce DX Developer Guide_ for details about this file.
-
-## Read All About It
-
-- [Salesforce Extensions Documentation](https://developer.salesforce.com/tools/vscode/)
-- [Salesforce CLI Setup Guide](https://developer.salesforce.com/docs/atlas.en-us.sfdx_setup.meta/sfdx_setup/sfdx_setup_intro.htm)
-- [Salesforce DX Developer Guide](https://developer.salesforce.com/docs/atlas.en-us.sfdx_dev.meta/sfdx_dev/sfdx_dev_intro.htm)
-- [Salesforce CLI Command Reference](https://developer.salesforce.com/docs/atlas.en-us.sfdx_cli_reference.meta/sfdx_cli_reference/cli_reference.htm)
+## note: There’s still some issue—if you have to resolve it, then let me know too. 🙂
