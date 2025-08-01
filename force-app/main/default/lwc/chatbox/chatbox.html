@@ -1,0 +1,30 @@
+<template>
+    <template if:true={selectedUser}>
+        <lightning-card title={chatTitle}>
+            <div class="slds-p-around_small" style="height: 250px; overflow-y: auto;">
+                <template for:each={messages} for:item="msg">
+                    <div key={msg.id} class={msg.cssClass}>
+                        <div class="slds-box slds-m-around_xx-small slds-theme_default">
+                            {msg.text}
+                        </div>
+                    </div>
+                </template>
+            </div>
+
+            <div class="slds-grid slds-p-around_small">
+                <lightning-input
+                    value={messageInput}
+                    onchange={handleInputChange}
+                    onkeydown={handleKeyPress}
+                    placeholder="Type your message here..."
+                    class="slds-col slds-size_9-of-10"
+                ></lightning-input>
+                <lightning-button
+                    label="Send"
+                    onclick={sendMessage}
+                    class="slds-col slds-size_1-of-10 slds-m-left_x-small"
+                ></lightning-button>
+            </div>
+        </lightning-card>
+    </template>
+</template>

@@ -1,0 +1,15 @@
+<template> 
+    <lightning-card title="User List" icon-name="standard:email">
+        <div class="slds-border_bottom"></div>
+
+        <div class="slds-m-top_medium slds-p-left_large" style="max-height: 300px;">
+            <template if:true={users}>
+                <template for:each={users} for:item="user">
+                    <p key={user.Id}  class="slds-p-vertical_xx-small slds-text-link"
+                        data-user-id={user.Id} data-user-name={user.Name} 
+                        onclick={handleMsg}>{user.Name}</p>
+                </template>
+            </template>
+        </div>
+    </lightning-card>
+</template>
